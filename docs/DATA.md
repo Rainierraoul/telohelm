@@ -1,6 +1,6 @@
 # Study records
 
-This guide describes the study records of the four scored runs, and of the adviser condition, behind 'Telohelm: replacing repeated language-model decisions with tested procedures in a changing task' (Simon Vajda). The records are in a data archive at https://doi.org/10.5281/zenodo.23993339 and are released under [CC BY 4.0](../LICENSE-data). The [README](../README.md) describes the software that reads them.
+This guide describes the study records of the four scored runs, and of the adviser condition, behind 'Telohelm: replacing repeated language-model decisions with tested procedures' (Simon Vajda). The records are in a data archive at https://doi.org/10.5281/zenodo.23993339 and are released under [CC BY 4.0](../LICENSE-data). The [README](../README.md) describes the software that reads them.
 
 ## Runs and ZIPs
 
