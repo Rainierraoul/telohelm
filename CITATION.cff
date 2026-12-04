@@ -15,7 +15,7 @@ abstract: >-
 authors:
   - family-names: Vajda
     given-names: Simon
-    affiliation: "Applied Artificial Intelligence Institute, Deakin University, Burwood, Victoria, Australia"
+    affiliation: "Applied Artificial Intelligence Initiative, Deakin University, Burwood, Victoria, Australia"
     orcid: "https://orcid.org/0000-0002-2751-4816"
 version: 0.1.0
 doi: 10.5281/zenodo.23993336

@@ -1,6 +1,6 @@
 # Telohelm
 
-This repository holds the software behind 'Telohelm: replacing repeated language-model decisions with tested procedures' by Simon Vajda, Applied Artificial Intelligence Institute, Deakin University, and a guide to its study records, which are archived separately. Paper status: submitted to ACM Transactions on Autonomous and Adaptive Systems in November 2026. It builds on an earlier paper by the author (Vajda, 2026; [preprint](https://doi.org/10.21203/rs.3.rs-11312211/v1), [code and data](https://doi.org/10.5281/zenodo.23225358)).
+This repository holds the software behind 'Telohelm: replacing repeated language-model decisions with tested procedures' by Simon Vajda, Applied Artificial Intelligence Initiative, Deakin University, and a guide to its study records, which are archived separately. Paper status: submitted to ACM Transactions on Autonomous and Adaptive Systems in November 2026. It builds on an earlier paper by the author (Vajda, 2026; [preprint](https://doi.org/10.21203/rs.3.rs-11312211/v1), [code and data](https://doi.org/10.5281/zenodo.23225358)).
 
 Telohelm is a self-adaptive agent for tasks in which the same decisions come up again and again. A reasoning model can make each decision, but each call costs tokens and a wait. Telohelm therefore asks the reasoning model, between episodes, to write a candidate procedure for one decision. An episode is one simulated run of the task, and a procedure is a short Python program that makes one decision from what the agent can observe.
 
